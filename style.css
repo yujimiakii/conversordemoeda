@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Fundo inspirado na paisagem da imagem */
+    background: linear-gradient(135deg, #021902, #8d8d8c);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-attachment: fixed;
+}
+
+.card {
+    /* Estilo pergaminho/diário */
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #031004;
+    box-shadow: 0 10px 30px rgba(76, 175, 80, 0.2);
+    width: 100%;
+    max-width: 450px;
+    color: #010301;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #021804;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+label {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 8px;
+    color: #0d340f;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #a5d6a7;
+    background: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus { border-color: #2e7d32; }
+
+.swap-btn {
+    background: #cddc39; /* Dourado/Verde da capa da Frieren */
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin: 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.swap-btn:hover {
+    transform: rotate(180deg);
+    background: #49903a;
+}
+
+/* Painel de resultado - O foco total na leitura */
+.result-panel {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f1f8e9;
+    border: 1px solid #c8e6c9;
+    border-radius: 15px;
+    text-align: center;
+    /* Proteção para o número não quebrar o layout */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+#resultDisplay {
+    font-family: 'Cinzel', serif;
+    font-size: 30px;
+    color: #1b5e20;
+    display: block; /* Garante que o número fique centralizado e abaixo */
+    margin-top: 10px;
+    line-height: 1.2;
+}
+
+.loading { color: #827717; }
